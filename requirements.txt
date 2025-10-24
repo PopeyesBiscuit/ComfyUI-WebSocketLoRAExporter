@@ -1,0 +1,11 @@
+# Requirements for ComfyUI-WebSocketLoRAExporter
+
+# Core dependencies
+safetensors>=0.3.0
+torch>=1.13.0
+
+# WebSocket support
+websockets>=10.0
+
+# Note: ComfyUI and its server components are expected to be already installed
+# as this is a custom node for ComfyUI
